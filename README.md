@@ -1,49 +1,30 @@
-# :hatched_chick: Hey, Welcome to my page! 👋👋👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="amonstercat — Java backend & AI agent engineering" src="assets/header-light.svg" width="100%">
+</picture>
 
-### **I'm Java Developer from China,currently living in ChengDu. 🐱🐱🐱**
-<!--
-**amonstercat/amonstercat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+Software engineer at **Meituan**, working on Java backend development and AI agents.<br>
+Graduate studies at **UESTC** — University of Electronic Science and Technology of China.
 
-- 🔭 I’m currently studying in university ...
-- 🌱 I’m currently learning Java...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking to collaborate on some interesting open source projects etc...
-- 💬 Ask me about ...
-- 📫 How to reach me: amonstercattt@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus
 
-<p align="center">
-  <img src="module.png"  height="400" width="400" ></a>
-</p>
-<!--START_SECTION:activity-->
+| | Areas & tools |
+| :--- | :--- |
+| **Backend** | Java, Spring Boot, MySQL, Redis · concurrency & distributed systems |
+| **LLM applications** | Python, RAG, tool calling, MCP |
+| **Agent systems** | Context & memory, orchestration, evaluation |
 
-- 🔭 I’m currently studying in university ...
-- 🌱 I’m currently learning Java
-- 👯 I’m looking for help with alogrithm、distributed Transaction etc...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: amonstercattt@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Writing & code
 
+**[一篇看懂 Agent 的运行机制](https://amonstercat.github.io/blog/agent-runtime-harness-context-tools/)**<br>
+Harnesses, context, memory and tool use — with diagrams and worked examples.
 
-<h3 align="left">Connect with me:</h3><p align="left">
-  <a href="https://www.youtube.com/channel/UCCL09EYmhAR2jeM8-dOiC8Q" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="zechenli2204" height="30" width="40" /></a>
-  <a href="https://twitter.com/amonstercatt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="amonstercatt" height="30" width="40" /></a>
-  <a href="https://www.leetcode.com/amonstercattt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="amonstercattt" height="30" width="40" /></a></p>
-  <h3 align="left">Languages and Tools:</h3><p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="hexo.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/hexoio/hexoio-icon.svg" alt="hexo" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+**[Java concurrency & algorithms](https://github.com/amonstercat/JavaCodePractice)**<br>
+Small implementations of futures, rate limiters, consistent hashing and Snowflake IDs.
 
+<br>
 
-
-
-
-
-
-
-
-
-
+[Blog](https://amonstercat.github.io/) &nbsp; / &nbsp; [Email](mailto:amonstercattt@gmail.com)
