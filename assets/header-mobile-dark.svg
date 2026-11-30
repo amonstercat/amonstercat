@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">amonstercat</title>
+  <desc id="desc">Java backend and AI agent engineering.</desc>
+  <rect width="480" height="150" rx="14" fill="#152923"/>
+  <text x="26" y="70" fill="#E1EFE8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="-1.5">amonstercat</text>
+  <text x="28" y="109" fill="#ADC8BB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">Java backend &amp; AI agents</text>
+  <path d="M370 56H402V87H442" stroke="#4C7362" stroke-width="1.5"/>
+  <circle cx="370" cy="56" r="5" fill="#8AB89F"/>
+  <circle cx="442" cy="87" r="4" fill="#152923" stroke="#8AB89F" stroke-width="1.5"/>
+</svg>

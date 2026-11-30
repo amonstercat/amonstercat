@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
   <img alt="amonstercat — Java backend & AI agent engineering" src="assets/header-light.svg" width="100%">
@@ -6,14 +8,14 @@
 
 <br>
 
-Software engineer at **Meituan**, working on Java backend development and AI agents.<br>
-Graduate studies at **UESTC** — University of Electronic Science and Technology of China.
+Java backend & AI agents at **Meituan**.<br>
+Graduate studies at **UESTC** (电子科技大学).
 
 ### Focus
 
 | | Areas & tools |
 | :--- | :--- |
-| **Backend** | Java, Spring Boot, MySQL, Redis · concurrency & distributed systems |
+| **Backend** | Java, Spring Boot, MySQL, Redis |
 | **LLM applications** | Python, RAG, tool calling, MCP |
 | **Agent systems** | Context & memory, orchestration, evaluation |
 
