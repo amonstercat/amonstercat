@@ -9,7 +9,6 @@
 <br>
 
 Java backend & AI agents at **Meituan**.<br>
-Graduate studies at **UESTC** (电子科技大学).
 
 ### Focus
 
