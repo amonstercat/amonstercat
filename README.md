@@ -9,8 +9,7 @@
 <br>
 
 Software engineer at **Meituan**, working on **AI agents and Java backend systems**.<br>
-My main focus is **human–AI collaboration in intelligent customer service**.<br>
-Graduate studies at **UESTC** (电子科技大学).
+My main focus is **human–AI collaboration in intelligent customer service**.
 
 [Blog](https://amonstercat.github.io/) &nbsp; / &nbsp; [Email](mailto:amonstercattt@gmail.com)
 
